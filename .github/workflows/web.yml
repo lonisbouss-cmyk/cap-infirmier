@@ -59,7 +59,7 @@ jobs:
         run: |
           echo "legacy-peer-deps=true" > .npmrc
           npm install
-          npx expo install react-dom react-native-web @expo/metro-runtime
+          npx expo install react-dom react-native-web @expo/metro-runtime expo-speech
           npx expo install --fix || true
       - name: Generer l'icone
         if: steps.check.outputs.changed == 'true'
