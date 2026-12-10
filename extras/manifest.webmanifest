@@ -6,10 +6,11 @@
   "start_url": "/cap-infirmier/",
   "scope": "/cap-infirmier/",
   "display": "standalone",
+  "categories": ["education", "medical"],
   "background_color": "#0B1F3A",
   "theme_color": "#0B1F3A",
   "icons": [
-    { "src": "/cap-infirmier/icon.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any" },
-    { "src": "/cap-infirmier/icon.png", "sizes": "1024x1024", "type": "image/png", "purpose": "maskable" }
+    { "src": "/cap-infirmier/icon.png", "sizes": "192x192 512x512 1024x1024", "type": "image/png", "purpose": "any" },
+    { "src": "/cap-infirmier/icon.png", "sizes": "192x192 512x512 1024x1024", "type": "image/png", "purpose": "maskable" }
   ]
 }
