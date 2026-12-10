@@ -40,6 +40,7 @@ jobs:
         run: |
           echo "legacy-peer-deps=true" > .npmrc
           npm install
+          npx expo install expo-speech
           npx expo install --fix || true
           npm ls react react-native expo || true
       - name: Generer l'icone
