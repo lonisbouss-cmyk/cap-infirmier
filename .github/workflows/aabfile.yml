@@ -1,0 +1,20 @@
+name: Copier l AAB sur une branche
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  copie:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Copier
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          mkdir w && cd w
+          gh release download aab -R $REPO -p CAP-Infirmier.aab
+          git init -q -b aabfile
+          git config user.name bot && git config user.email bot@example.com
+          git add CAP-Infirmier.aab && git commit -qm aab
+          git push -f https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git aabfile
