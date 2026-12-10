@@ -70,7 +70,7 @@ jobs:
         working-directory: app
         run: |
           npx expo export --platform web
-          cp ../repo/extras/*.html dist/
+          cp ../repo/extras/*.html ../repo/extras/*.xml dist/
           cp ../repo/extras/sw.js ../repo/extras/manifest.webmanifest dist/
           cp icon.png dist/icon.png
           node ../repo/extras/pwa-inject.js dist/index.html
