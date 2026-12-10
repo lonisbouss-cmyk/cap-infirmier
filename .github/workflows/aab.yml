@@ -56,7 +56,7 @@ jobs:
         run: |
           echo "legacy-peer-deps=true" > .npmrc
           npm install
-          npx expo install expo-speech
+          npx expo install expo-speech react-native-android-widget
           npx expo install --fix || true
       - name: Generer l'icone
         working-directory: app
